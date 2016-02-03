@@ -1,1 +1,2 @@
-![Org Chart](https://s3-us-west-2.amazonaws.com/cs456-images/Org+Chart.jpeg)
+![Org Chart](https://drive.google.com/file/d/0B1icSDodwzcpYXRwUkJaQzFrZjA/view?usp=sharing)
+

@@ -82,7 +82,7 @@ The plan is to release this game to the Apple App Store and the Google Play Stor
 * Add a way to add todo list items that have a deadline.  Most todo list apps have deadlines but it only includes the day and not the time.
 * (your idea here)
 
-## Current Interested Individuals 2/5
+## Team Members
 1. [David Taylor](https://github.com/longlostbro)
 * [Justin Liu](https://github.com/liukaichi)
 * [Tanner Madsen](https://github.com/tanmad21)

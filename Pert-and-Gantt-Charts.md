@@ -4,3 +4,4 @@ Pert Chart:
 
 Gantt Chart: 
 * https://drive.google.com/file/d/0B1icSDodwzcpVHJjaWtKUWxCTjQ/view?usp=sharing (OLD)
+* https://drive.google.com/file/d/0B1icSDodwzcpY3hCUlN1cmRMT1E/view?usp=sharing (NEW)
